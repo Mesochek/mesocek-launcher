@@ -7,11 +7,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>SampLauncher</AssemblyName>
     <ApplicationIcon>Assets\launcher.ico</ApplicationIcon>
-    <Version>0.1.0-beta</Version>
-    <AssemblyVersion>0.1.0.0</AssemblyVersion>
-    <FileVersion>0.1.0.0</FileVersion>
-    <Product>mesocek UltraFPS Launcher</Product>
+    <Version>0.5.0</Version>
+    <AssemblyVersion>0.5.0.0</AssemblyVersion>
+    <FileVersion>0.5.0.0</FileVersion>
+    <Product>mesocek Launcher</Product>
     <Authors>Mesochek</Authors>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="System.Management" Version="9.0.0" />
@@ -19,5 +20,8 @@
   <ItemGroup>
     <Resource Include="Assets\logo.gif" />
     <Resource Include="Assets\launcher.ico" />
+    <Resource Include="Assets\preset_low.jpg" />
+    <Resource Include="Assets\preset_med.jpg" />
+    <Resource Include="Assets\preset_high.jpg" />
   </ItemGroup>
 </Project>
